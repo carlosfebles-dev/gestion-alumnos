@@ -66,18 +66,6 @@ public class AlumnoRepository {
         return alumnos;
     }
 
-    public ArrayList<Alumno> buscarPorNombre(String nombre) throws IOException {
-        ArrayList<Alumno> alumnos = new ArrayList<>();
-        ArrayList<Alumno> alumnosTotal = obtenerTodos();
-
-        for (Alumno alumno : alumnosTotal) {
-            if (alumno.getNombre().toLowerCase().contains(nombre.toLowerCase())) {
-                alumnos.add(alumno);
-            }
-        }
-        return alumnos;
-    }
-
     public boolean eliminarPorNombre(String nombre) throws IOException {
         boolean eliminado = false;
         ArrayList<Alumno> alumnos = obtenerTodos();

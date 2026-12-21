@@ -27,7 +27,15 @@ public class AlumnoService {
     }
 
     public ArrayList<Alumno> buscarPorNombre(String nombre) throws IOException {
-        return repository.buscarPorNombre(nombre);
+        ArrayList<Alumno> alumnos = new ArrayList<>();
+        ArrayList<Alumno> alumnosTotal = obtenerTodos();
+
+        for (Alumno alumno : alumnosTotal) {
+            if (alumno.getNombre().toLowerCase().contains(nombre.toLowerCase())) {
+                alumnos.add(alumno);
+            }
+        }
+        return alumnos;
     }
 
     public boolean eliminarAlumno(String nombre) throws IOException {
