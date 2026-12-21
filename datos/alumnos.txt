@@ -1,0 +1,5 @@
+Maria Elena;22;DAM
+Carlos;20;DAM
+Angela;22;Barista
+Juan Alberto;7;lleca
+Miguel;1;Guarderia
